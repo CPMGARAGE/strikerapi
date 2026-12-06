@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T05:39:13.986552",
-  "last_updated_readable": "2026-12-06 05:39:13 UTC",
+  "last_updated": "2026-12-06T15:09:42.730306",
+  "last_updated_readable": "2026-12-06 15:09:42 UTC",
   "fixtures_count": 2,
   "players_count": 0,
   "live_matches": 0,
@@ -8,6 +8,6 @@
   "status": "success",
   "data_window": "2 hours from current time",
   "source": "gtleagues.com",
-  "current_time": "05:39",
-  "debug_info": "Scraped at 05:39:13"
+  "current_time": "15:09",
+  "debug_info": "Scraped at 15:09:42"
 }
