@@ -1,22 +1,22 @@
 [
   {
-    "kickoff_time": "00:15",
+    "kickoff_time": "04:19",
     "week": "GT Week Test",
     "home_team": "Test Team A",
     "away_team": "Test Team B",
     "tv_channel": "GT Test",
     "status": "Upcoming",
-    "last_updated": "2026-12-17T23:45:25.170129",
+    "last_updated": "2026-12-18T03:49:33.724464",
     "match_id": "TEST_A_B"
   },
   {
-    "kickoff_time": "00:45",
+    "kickoff_time": "04:49",
     "week": "GT Week Test",
     "home_team": "Test Team C",
     "away_team": "Test Team D",
     "tv_channel": "GT Test",
     "status": "Upcoming",
-    "last_updated": "2026-12-17T23:45:25.170138",
+    "last_updated": "2026-12-18T03:49:33.724473",
     "match_id": "TEST_C_D"
   }
 ]
